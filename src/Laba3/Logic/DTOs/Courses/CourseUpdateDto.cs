@@ -1,0 +1,15 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace Logic.DTOs.Courses;
+
+public class CourseUpdateDto
+{
+    [Required]
+    [MaxLength(200)]
+    public string Title { get; set; } = string.Empty;
+
+    [Range(1, 10)]
+    public int Credits { get; set; }
+
+    public int? InstructorId { get; set; }
+}
