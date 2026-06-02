@@ -10,7 +10,7 @@ public static class Program
     /// <summary>
     /// Номер выполняемой задачи
     /// </summary>
-    private const int RUN_TASK_NUMBER = 1;
+    private static readonly int RunTaskNumber = 2;
 
     /// <summary>
     /// Старт программы
@@ -21,7 +21,7 @@ public static class Program
 
         // todo: можно переписать на ввод с консоли
 
-        switch (RUN_TASK_NUMBER)
+        switch (RunTaskNumber)
         {
             case 1:
                 service.RunTask1();

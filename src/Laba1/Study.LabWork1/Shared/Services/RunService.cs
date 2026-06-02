@@ -1,3 +1,4 @@
+using Study.LabWork1.Features.Task2;
 using Study.LabWork1.Shared.Abstractions;
 
 namespace Study.LabWork1.Shared.Services;
@@ -15,7 +16,18 @@ public class RunService : IRunService
     /// <summary>
     /// Задание 2
     /// </summary>
-    public void RunTask2() => throw new NotImplementedException();
+    public void RunTask2()
+    {
+        var loggerFactory = new LoggerFactory();
+
+        var consoleLogger = loggerFactory.CreateLogger(LoggerType.Console);
+        var fileLogger = loggerFactory.CreateLogger(LoggerType.File);
+        var remoteServerLogger = loggerFactory.CreateLogger(LoggerType.RemoteServer);
+
+        consoleLogger.Log("Сообщение записано в консоль.");
+        fileLogger.Log("Сообщение записано в файл.");
+        remoteServerLogger.Log("Сообщение отправлено на удалённый сервер.");
+    }
 
     /// <summary>
     /// Задание 3
